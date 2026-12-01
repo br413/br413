@@ -120,3 +120,4 @@ Automated heartbeat for the [90-day contribution plan](./90-day-contribution-pla
 | 2026-11-27 | Friday | README/ADR/ops runbook update; cross-link writing or portfolio |
 | 2026-11-28 | Saturday | Optional: review open PRs or 90-day plan checklist |
 | 2026-11-29 | Sunday | Optional: review open PRs or 90-day plan checklist |
+| 2026-12-01 | Tuesday | Optional: review open PRs or 90-day plan checklist |
