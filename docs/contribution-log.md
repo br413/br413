@@ -127,3 +127,4 @@ Automated heartbeat for the [90-day contribution plan](./90-day-contribution-pla
 | 2026-12-05 | Saturday | Optional: review open PRs or 90-day plan checklist |
 | 2026-12-06 | Sunday | Optional: review open PRs or 90-day plan checklist |
 | 2026-12-08 | Tuesday | Optional: review open PRs or 90-day plan checklist |
+| 2026-12-10 | Thursday | Optional: review open PRs or 90-day plan checklist |
